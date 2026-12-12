@@ -57,7 +57,7 @@
       replace(p,'苏州地区后续发展逐步结束，开发、技术、服务与数据资源向南京迁移；具体最终部署地点仍以正式公告为准。','苏州节点相关服务与资源正按计划迁移至南京主服务节点；青海西宁既有机房保持运行。');
     });
 
-    qa('.migration-layout').forEach(box=>{
+    qa('.migration-layout:not(.hx-current-nodes)').forEach(box=>{
       const cards=qa('.city-card',box);
       const s0=cards[0],s1=cards[1];
       if(s0){const a=q('.city-label strong',s0),b=q('.city-label span',s0);if(a)a.textContent='SUZHOU';if(b)b.textContent='苏州节点 · 服务与资源迁出';}
@@ -74,9 +74,9 @@
       }
     });
 
-    qa('.infra-note').forEach(n=>n.textContent='苏州节点相关服务与资源正按计划迁移至南京主服务节点。青海西宁既有机房保持运行，不属于本次迁移范围。图示建筑仅用于城市识别，不代表实际机房建筑或部署地点。');
+    qa('.infra-note:not(.hx-current-infra-note)').forEach(n=>n.textContent='苏州节点相关服务与资源正按计划迁移至南京主服务节点。青海西宁既有机房保持运行，不属于本次迁移范围。图示建筑仅用于城市识别，不代表实际机房建筑或部署地点。');
 
-    if(location.pathname.endsWith('/infrastructure.html')||location.pathname.endsWith('infrastructure.html')){
+    if(location.pathname.endsWith('infrastructure.html')&&!q('.hx-current-node-status')){
       const grid=q('.status-grid');
       const cards=qa('.status',grid);
       if(cards[0]){const h=q('h3',cards[0]),p=q('p',cards[0]);if(h)h.textContent='苏州节点';if(p)p.textContent='相关服务与资源按迁移安排逐步迁出。';}
@@ -105,7 +105,7 @@
     copy?.classList.add('in');visual?.classList.add('in');
     if(copy){copy.style.opacity='1';copy.style.visibility='visible';copy.style.transform='none'}
     if(visual){visual.style.opacity='1';visual.style.visibility='visible';visual.style.transform='none'}
-    Promise.resolve().then(()=>import('./hero-webgl.js?v=20260906-9')).catch(err=>{
+    Promise.resolve().then(()=>import('./hero-webgl.js?v=20261212-1')).catch(err=>{
       console.warn('[HongXing] WebGL hero unavailable; static hero retained.',err);
       hero?.classList.remove('hx-shader-hero');
       if(copy){copy.style.display='block';copy.style.opacity='1';copy.style.visibility='visible'}

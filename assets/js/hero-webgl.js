@@ -33,19 +33,9 @@ copy.innerHTML=`
         <path d="M0 56H1000M0 112H1000M0 168H1000M0 224H1000"/>
         <path d="M125 0V280M250 0V280M375 0V280M500 0V280M625 0V280M750 0V280M875 0V280"/>
       </g>
-      <g class="hx-red-lanes">
-        <path class="hx-lane hx-lane-red lane-a" d="M110 215 C300 218 405 82 590 70"/>
-        <path class="hx-lane hx-lane-red lane-b" d="M110 223 C302 226 408 90 590 78"/>
-        <path class="hx-lane hx-lane-red lane-c" d="M110 207 C298 210 402 74 590 62"/>
-      </g>
       <g class="hx-gray-lanes">
         <path class="hx-lane hx-lane-gray lane-a" d="M800 215 C760 158 700 91 590 70"/>
         <path class="hx-lane hx-lane-gray lane-b" d="M807 221 C766 164 705 98 595 77"/>
-      </g>
-      <g class="hx-node-matrix hx-node-s" transform="translate(110 215)">
-        <rect x="-13" y="-13" width="5" height="5"/><rect x="-4" y="-13" width="5" height="5"/><rect x="5" y="-13" width="5" height="5"/>
-        <rect x="-13" y="-4" width="5" height="5"/><rect class="core" x="-4" y="-4" width="5" height="5"/><rect x="5" y="-4" width="5" height="5"/>
-        <rect x="-13" y="5" width="5" height="5"/><rect x="-4" y="5" width="5" height="5"/><rect x="5" y="5" width="5" height="5"/>
       </g>
       <g class="hx-node-matrix hx-node-n" transform="translate(590 70)">
         <rect x="-16" y="-16" width="6" height="6"/><rect x="-5" y="-16" width="6" height="6"/><rect x="6" y="-16" width="6" height="6"/>
@@ -60,7 +50,6 @@ copy.innerHTML=`
     </svg>
     <div class="hx-region-label nanjing"><span><strong>南京</strong><small>NANJING · PRIMARY</small></span></div>
     <div class="hx-region-label xining"><span><strong>青海西宁</strong><small>XINING · ACTIVE</small></span></div>
-    <div class="hx-region-label suzhou"><span><strong>苏州</strong><small>SUZHOU · MIGRATING</small></span></div>
   </div>`;
 
 visual.innerHTML=`<div class="hx-particle-stage"><canvas class="hx-particle-canvas" aria-hidden="true"></canvas><div class="hx-particle-vignette"></div></div>`;
